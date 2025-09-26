@@ -1,3 +1,5 @@
 ^bioapi\.Rproj$
 ^\.Rproj\.user$
 ^LICENSE\.md$
+^create\.R$
+^\.RData$
