@@ -3,3 +3,4 @@
 ^LICENSE\.md$
 ^create\.R$
 ^\.RData$
+^main\.Rproj$
