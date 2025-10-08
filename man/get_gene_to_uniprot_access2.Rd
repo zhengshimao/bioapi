@@ -28,9 +28,14 @@ speeding up retrieval for large gene lists.
 \examples{
 \dontrun{
 library(furrr)
+## Explicitly specifying number of workers
+## (default is parallelly::availableCores())
 plan(multisession, workers = 4)
+message("Number of parallel workers: ", nbrOfWorkers())
 genes <- c("TP53", "BRCA1", "EGFR", "KRAS", "BRAF", "PIK3CA")
 df <- get_gene_to_uniprot_access2(genes)
 }
+## Explicitly close multisession workers by switching plan
+plan(sequential)
 
 }
